@@ -1,0 +1,85 @@
+mode,id,question,gold_pdf_pages,first_hit_rank,top_pages
+keyword,r01,What will Ghana's national daily minimum wage be in 2027?,70,2,69 70 152 108 131
+keyword,r02,By what percentage will public sector base pay rise in 2027?,70,1,70 70 152 103 105
+keyword,r03,How much money is allocated to the Big Push programme in 2027?,183,1,183 176 64 198 181
+keyword,r04,What are total revenue and grants projected to be in 2027?,86,1,86 86 85 87 193
+keyword,r05,How big was Ghana's public debt in cedis at the end of October 2026?,73|307,1,73 25 25 73 55
+keyword,r06,What was the debt-to-GDP ratio at the end of October 2026?,73|25|307,1,73 25 55 25 62
+keyword,r07,How much did the cedi lose against the US dollar by end-October 2026?,60|25,1,60 25 55 73 61
+keyword,r08,How many pupils are fed every day under the Ghana School Feeding Programme?,160,1,160 161 178 124 122
+keyword,r09,How much is the school feeding grant per child?,160,1,160 161 178 160 123
+keyword,r10,How much money is set aside for free sanitary pads for girls?,177,1,177 178 175 176 95
+keyword,r11,How much is allocated to GETFund for educational infrastructure?,177,1,177 180 179 176 305
+keyword,r12,How much small-scale gold has GoldBod exported since January 2026?,100,1,100 101 43 137 305
+keyword,r13,What did the Social Protection Act 2025 create?,159,1,159 161 160 178 91
+keyword,r14,How many health professionals did the Ministry of Health get clearance to recruit?,158,1,158 152 158 118 159
+keyword,r15,What was Ghana's unemployment rate in 2025?,28,5,79 79 55 55 28
+keyword,r16,What has Ghana's average real GDP growth been since 1990?,28,1,28 83 54 55 15
+keyword,r17,How much was in the US Dollar Sinking Fund in November 2026?,75,1,75 109 74 25 110
+keyword,r18,When are the next Eurobond repayments due and how much are they?,75,2,74 75 75 196 18
+keyword,r19,What is the total appropriation for the year ending 31 December 2027?,87,1,87 13 115 40 198
+keyword,r20,How much capital spending goes to the Big Push from domestic funds in 2027?,87,,64 198 183 176 194
+keyword,r21,How fast did the industry sector grow in the first half of 2026?,57,1,57 56 56 59 52
+keyword,r22,How much did the government pay in interest from January to October 2026?,64,,71 75 70 71 55
+keyword,r23,What fiscal deficit is planned for 2027 as a share of GDP?,85,2,66 85 61 85 88
+keyword,r24,How much non-oil tax revenue is expected in 2027?,86,1,86 197 193 193 197
+keyword,r25,How many units of blood did the National Blood Service collect?,158,1,158 282 296 303 289
+keyword,r26,What credit rating did Fitch give Ghana in May 2026?,311,1,311 76 32 33 109
+keyword,r27,What is the 2027 spending ceiling for the Accra Metropolitan Assembly?,245,,122 122 95 139 65
+keyword,r28,What was Ghana's total public debt as a share of GDP in 2024?,307,1,307 73 64 74 73
+meaning,r01,What will Ghana's national daily minimum wage be in 2027?,70,,69 31 30 85 21
+meaning,r02,By what percentage will public sector base pay rise in 2027?,70,,85 152 105 87 74
+meaning,r03,How much money is allocated to the Big Push programme in 2027?,183,,87 218 220 222 219
+meaning,r04,What are total revenue and grants projected to be in 2027?,86,2,85 86 87 262 260
+meaning,r05,How big was Ghana's public debt in cedis at the end of October 2026?,73|307,4,54 192 61 73 55
+meaning,r06,What was the debt-to-GDP ratio at the end of October 2026?,73|25|307,3,74 55 307 54 66
+meaning,r07,How much did the cedi lose against the US dollar by end-October 2026?,60|25,1,60 74 61 74 54
+meaning,r08,How many pupils are fed every day under the Ghana School Feeding Programme?,160,1,160 151 198 271 170
+meaning,r09,How much is the school feeding grant per child?,160,1,160 177 178 194 194
+meaning,r10,How much money is set aside for free sanitary pads for girls?,177,2,178 177 313 194 198
+meaning,r11,How much is allocated to GETFund for educational infrastructure?,177,1,177 225 72 219 231
+meaning,r12,How much small-scale gold has GoldBod exported since January 2026?,100,1,100 81 81 43 81
+meaning,r13,What did the Social Protection Act 2025 create?,159,2,161 159 131 161 68
+meaning,r14,How many health professionals did the Ministry of Health get clearance to recruit?,158,1,158 263 304 289 297
+meaning,r15,What was Ghana's unemployment rate in 2025?,28,,54 31 55 82 21
+meaning,r16,What has Ghana's average real GDP growth been since 1990?,28,1,28 55 21 192 196
+meaning,r17,How much was in the US Dollar Sinking Fund in November 2026?,75,,74 55 190 107 82
+meaning,r18,When are the next Eurobond repayments due and how much are they?,75,3,74 74 75 100 75
+meaning,r19,What is the total appropriation for the year ending 31 December 2027?,87,,218 222 220 217 219
+meaning,r20,How much capital spending goes to the Big Push from domestic funds in 2027?,87,3,64 182 87 85 85
+meaning,r21,How fast did the industry sector grow in the first half of 2026?,57,1,57 78 59 20 57
+meaning,r22,How much did the government pay in interest from January to October 2026?,64,,192 191 55 74 194
+meaning,r23,What fiscal deficit is planned for 2027 as a share of GDP?,85,1,85 83 84 85 87
+meaning,r24,How much non-oil tax revenue is expected in 2027?,86,1,86 193 107 197 193
+meaning,r25,How many units of blood did the National Blood Service collect?,158,1,158 274 303 283 296
+meaning,r26,What credit rating did Fitch give Ghana in May 2026?,311,1,311 76 79 80 118
+meaning,r27,What is the 2027 spending ceiling for the Accra Metropolitan Assembly?,245,,241 261 254 85 217
+meaning,r28,What was Ghana's total public debt as a share of GDP in 2024?,307,,31 55 54 85 73
+hybrid,r01,What will Ghana's national daily minimum wage be in 2027?,70,3,69 152 70 70 3
+hybrid,r02,By what percentage will public sector base pay rise in 2027?,70,2,152 70 103 85 209
+hybrid,r03,How much money is allocated to the Big Push programme in 2027?,183,3,64 176 183 180 72
+hybrid,r04,What are total revenue and grants projected to be in 2027?,86,1,86 85 87 86 107
+hybrid,r05,How big was Ghana's public debt in cedis at the end of October 2026?,73|307,1,73 55 61 74 25
+hybrid,r06,What was the debt-to-GDP ratio at the end of October 2026?,73|25|307,3,55 74 73 66 25
+hybrid,r07,How much did the cedi lose against the US dollar by end-October 2026?,60|25,1,60 61 55 65 75
+hybrid,r08,How many pupils are fed every day under the Ghana School Feeding Programme?,160,1,160 161 124 129 113
+hybrid,r09,How much is the school feeding grant per child?,160,1,160 178 161 160 177
+hybrid,r10,How much money is set aside for free sanitary pads for girls?,177,1,177 178 313 175 313
+hybrid,r11,How much is allocated to GETFund for educational infrastructure?,177,1,177 176 178 180 180
+hybrid,r12,How much small-scale gold has GoldBod exported since January 2026?,100,1,100 43 101 81 140
+hybrid,r13,What did the Social Protection Act 2025 create?,159,1,159 161 161 68 168
+hybrid,r14,How many health professionals did the Ministry of Health get clearance to recruit?,158,1,158 289 152 118 159
+hybrid,r15,What was Ghana's unemployment rate in 2025?,28,3,55 79 28 79 54
+hybrid,r16,What has Ghana's average real GDP growth been since 1990?,28,1,28 55 54 56 79
+hybrid,r17,How much was in the US Dollar Sinking Fund in November 2026?,75,3,74 109 75 72 107
+hybrid,r18,When are the next Eurobond repayments due and how much are they?,75,2,74 75 74 75 196
+hybrid,r19,What is the total appropriation for the year ending 31 December 2027?,87,2,13 87 87 218 222
+hybrid,r20,How much capital spending goes to the Big Push from domestic funds in 2027?,87,3,64 182 87 84 95
+hybrid,r21,How fast did the industry sector grow in the first half of 2026?,57,1,57 59 56 57 55
+hybrid,r22,How much did the government pay in interest from January to October 2026?,64,,55 73 74 66 62
+hybrid,r23,What fiscal deficit is planned for 2027 as a share of GDP?,85,1,85 66 85 85 83
+hybrid,r24,How much non-oil tax revenue is expected in 2027?,86,1,86 193 197 193 62
+hybrid,r25,How many units of blood did the National Blood Service collect?,158,1,158 303 282 296 274
+hybrid,r26,What credit rating did Fitch give Ghana in May 2026?,311,1,311 76 118 80 79
+hybrid,r27,What is the 2027 spending ceiling for the Accra Metropolitan Assembly?,245,1,245 261 122 254 265
+hybrid,r28,What was Ghana's total public debt as a share of GDP in 2024?,307,,73 74 66 85 316

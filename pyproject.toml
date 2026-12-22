@@ -1,0 +1,23 @@
+[project]
+name = "ghana-policy-qa"
+version = "0.1.0"
+description = "Ask Ghana's 2027 Budget Statement questions and get answers with page citations."
+requires-python = ">=3.11"
+dependencies = [
+    "fastembed>=0.6",
+    "google-genai>=1.0",
+    "numpy>=1.26",
+    "pymupdf>=1.24",
+    "rank-bm25>=0.2.2",
+    "streamlit>=1.40",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
